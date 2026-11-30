@@ -1,0 +1,34 @@
+{
+  "nightly": {
+    "commit_message": "Modified: meta.json",
+    "commit_sha": "8f64bc3795878c8cb83b471ef06317720ea49dbd",
+    "description": "Nightly snapshot",
+    "last_updated": "2026-11-24T14:32:09.000Z",
+    "last_updated_url": "https://github.com/edbfi/qflood/actions/runs/45415182721",
+    "tags": [
+      "",
+      "nightly",
+      "nightly-8f64bc3",
+      "nightly-5.3.1--43020125678",
+      "nightly-v5",
+      "nightly-v5.3",
+      "nightly-v5.3.1"
+    ]
+  },
+  "release": {
+    "commit_message": "Modified: meta.json",
+    "commit_sha": "8a8231722196e75f1430b47d8e09e384dd1406d8",
+    "description": "Releases",
+    "last_updated": "2026-11-24T14:32:09.000Z",
+    "last_updated_url": "https://github.com/edbfi/qflood/actions/runs/45415183679",
+    "tags": [
+      "latest",
+      "release",
+      "release-8a82317",
+      "release-5.3.1--4.16.4",
+      "release-v5",
+      "release-v5.3",
+      "release-v5.3.1"
+    ]
+  }
+}

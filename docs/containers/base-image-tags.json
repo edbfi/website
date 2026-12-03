@@ -16,15 +16,15 @@
     ]
   },
   "noblevpn": {
-    "commit_message": "Modified: meta.json, packages.txt",
-    "commit_sha": "45cbe7d6661647c1673bdccc9e95c6606f48095d",
+    "commit_message": "Modified: packages.txt",
+    "commit_sha": "5f810c9897e2976470eca70c0cdc4589bc03dd8e",
     "description": "Ubuntu 24.04",
-    "last_updated": "2026-12-02T05:08:21.000Z",
-    "last_updated_url": "https://github.com/edbfi/base-image/actions/runs/46814893420",
+    "last_updated": "2026-12-03T05:49:01.000Z",
+    "last_updated_url": "https://github.com/edbfi/base-image/actions/runs/47045346076",
     "tags": [
       "",
       "noblevpn",
-      "noblevpn-45cbe7d",
+      "noblevpn-5f810c9",
       "",
       "",
       "",

@@ -1,16 +1,15 @@
 {
   "nightly": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "1afa4861ac896af7119f808033c2eee774c8c302",
+    "commit_sha": "37a95514aeb8fe25abcb5f9e31ceb9bc421385c1",
     "description": "Every commit to develop",
-    "hide": false,
-    "last_updated": "2026-12-07T00:58:19.000Z",
-    "last_updated_url": "https://github.com/hotio/sabnzbd/actions/runs/47725905666",
+    "last_updated": "2026-10-07T16:09:07.000Z",
+    "last_updated_url": "https://github.com/edbfi/sabnzbd/actions/runs/37649795125",
     "tags": [
       "",
       "nightly",
-      "nightly-1afa486",
-      "nightly-650e06f3e897551063f14847385e1751339b22fb",
+      "nightly-37a9551",
+      "nightly-ac75c14084705c9e66d3df21bf74c7617ade7ee3",
       "",
       "",
       ""
@@ -18,15 +17,14 @@
   },
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "db3b1f9756ba22f2283942e5d193963c1a61781b",
+    "commit_sha": "05c2c1c6ac55ecbe094ae25ed8e228e298140ccf",
     "description": "Releases",
-    "hide": false,
-    "last_updated": "2026-12-05T19:05:10.000Z",
-    "last_updated_url": "https://github.com/hotio/sabnzbd/actions/runs/47557513205",
+    "last_updated": "2026-10-07T09:06:39.000Z",
+    "last_updated_url": "https://github.com/edbfi/sabnzbd/actions/runs/37598337724",
     "tags": [
       "latest",
       "release",
-      "release-db3b1f9",
+      "release-05c2c1c",
       "release-5.1.3",
       "release-v5",
       "release-v5.1",
@@ -35,16 +33,15 @@
   },
   "testing": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "110f3ca6954129979d72f19957d541a9b26168a7",
+    "commit_sha": "b55ac39b5cf3a8f8384568b54da2d020436f393e",
     "description": "Pre-releases",
-    "hide": false,
-    "last_updated": "2026-12-05T19:05:13.000Z",
-    "last_updated_url": "https://github.com/hotio/sabnzbd/actions/runs/47557518699",
+    "last_updated": "2026-10-07T09:06:40.000Z",
+    "last_updated_url": "https://github.com/edbfi/sabnzbd/actions/runs/37598340991",
     "tags": [
       "",
       "testing",
-      "testing-110f3ca",
-      "testing-5.2.0RC3",
+      "testing-b55ac39",
+      "testing-5.2.0Beta2",
       "",
       "",
       ""

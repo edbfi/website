@@ -1,0 +1,34 @@
+{
+  "alpinevpn": {
+    "commit_message": "Modified: packages.txt",
+    "commit_sha": "c731b34666b73b60acaf9c0b023bceb1b835be94",
+    "description": "Alpine 3.23",
+    "last_updated": "2026-12-05T12:48:38.000Z",
+    "last_updated_url": "https://github.com/edbfi/base-image/actions/runs/47521626343",
+    "tags": [
+      "",
+      "alpinevpn",
+      "alpinevpn-c731b34",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "noblevpn": {
+    "commit_message": "Modified: packages.txt",
+    "commit_sha": "bf33fce7d71c8e16ee72fdb1a532d00c1f6c8587",
+    "description": "Ubuntu 24.04",
+    "last_updated": "2026-12-04T06:30:41.000Z",
+    "last_updated_url": "https://github.com/edbfi/base-image/actions/runs/47281889336",
+    "tags": [
+      "",
+      "noblevpn",
+      "noblevpn-bf33fce",
+      "",
+      "",
+      "",
+      ""
+    ]
+  }
+}

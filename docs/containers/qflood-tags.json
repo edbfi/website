@@ -17,18 +17,18 @@
   },
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "b7cd3bee007eb628cea84f45e51c069371d91596",
+    "commit_sha": "ca46002d72dd07c5208607d60a62d66cf3a7d1ca",
     "description": "Releases",
-    "last_updated": "2026-12-19T21:52:45.000Z",
-    "last_updated_url": "https://github.com/edbfi/qflood/actions/runs/50544366157",
+    "last_updated": "2026-12-25T02:10:10.000Z",
+    "last_updated_url": "https://github.com/edbfi/qflood/actions/runs/51707186518",
     "tags": [
       "latest",
       "release",
-      "release-b7cd3be",
-      "release-5.3.1--4.20.1",
+      "release-ca46002",
+      "release-5.3.2--4.20.1",
       "release-v5",
       "release-v5.3",
-      "release-v5.3.1"
+      "release-v5.3.2"
     ]
   }
 }

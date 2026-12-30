@@ -1,15 +1,15 @@
 {
   "nightly": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "090b147eb09310b6f8b1aa2e87c02edc51e1b782",
+    "commit_sha": "58c7ba737b4ccb07393dd93766b6edf69260c4db",
     "description": "Every commit to develop",
-    "last_updated": "2026-12-30T16:46:23.000Z",
-    "last_updated_url": "https://github.com/edbfi/sabnzbd/actions/runs/52795049789",
+    "last_updated": "2026-12-30T22:38:34.000Z",
+    "last_updated_url": "https://github.com/edbfi/sabnzbd/actions/runs/52854704821",
     "tags": [
       "",
       "nightly",
-      "nightly-090b147",
-      "nightly-42e8aaca22d27afa5f722d2bc57916e93a824b7d",
+      "nightly-58c7ba7",
+      "nightly-85409cb30d708bd3c68adab6423082f36d9d0a6f",
       "",
       "",
       ""

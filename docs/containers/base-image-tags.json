@@ -1,14 +1,14 @@
 {
   "alpinevpn": {
     "commit_message": "Modified: packages.txt",
-    "commit_sha": "5316e4d4e78e274cdb432146872b39bfe7401c38",
+    "commit_sha": "b99f7b783ad5383ad6e23bf29f7d1d4c55b01f97",
     "description": "Alpine 3.25",
-    "last_updated": "2026-12-30T01:47:14.000Z",
-    "last_updated_url": "https://github.com/edbfi/base-image/actions/runs/52657406166",
+    "last_updated": "2026-12-30T16:57:03.000Z",
+    "last_updated_url": "https://github.com/edbfi/base-image/actions/runs/52796954762",
     "tags": [
       "",
       "alpinevpn",
-      "alpinevpn-5316e4d",
+      "alpinevpn-b99f7b7",
       "",
       "",
       "",

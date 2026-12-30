@@ -1,14 +1,14 @@
 {
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "d3f768ecce152fc4417bd198b2d734fc40cf2851",
+    "commit_sha": "691852ec9bad84754364c77fba21edb0d89dca8c",
     "description": "Releases",
-    "last_updated": "2026-12-30T08:57:48.000Z",
-    "last_updated_url": "https://github.com/edbfi/qbittorrent/actions/runs/52716427652",
+    "last_updated": "2026-12-30T22:40:19.000Z",
+    "last_updated_url": "https://github.com/edbfi/qbittorrent/actions/runs/52854964884",
     "tags": [
       "latest",
       "release",
-      "release-d3f768e",
+      "release-691852e",
       "release-5.3.2",
       "release-v5",
       "release-v5.3",

@@ -33,18 +33,18 @@
   },
   "testing": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "9f17b657bf62a6b79a9a0de2e1866d6db1cec20f",
+    "commit_sha": "711b161ecad90089f35a155cee869f6eea8d1db4",
     "description": "Pre-releases",
-    "last_updated": "2026-12-30T08:54:52.000Z",
-    "last_updated_url": "https://github.com/edbfi/sabnzbd/actions/runs/52715994184",
+    "last_updated": "2026-12-30T16:46:34.000Z",
+    "last_updated_url": "https://github.com/edbfi/sabnzbd/actions/runs/52795080128",
     "tags": [
       "",
       "testing",
-      "testing-9f17b65",
-      "testing-5.2.1RC2",
-      "",
-      "",
-      ""
+      "testing-711b161",
+      "testing-5.2.1",
+      "testing-v5",
+      "testing-v5.2",
+      "testing-v5.2.1"
     ]
   }
 }

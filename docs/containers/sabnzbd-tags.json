@@ -17,14 +17,14 @@
   },
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "76f1f37c402138b8e55178bd721466d0f2622228",
+    "commit_sha": "c27c316c243855e52f58357d856b40f70e41e4ad",
     "description": "Releases",
-    "last_updated": "2026-12-30T16:46:24.000Z",
-    "last_updated_url": "https://github.com/edbfi/sabnzbd/actions/runs/52795053486",
+    "last_updated": "2026-12-30T22:38:27.000Z",
+    "last_updated_url": "https://github.com/edbfi/sabnzbd/actions/runs/52854686365",
     "tags": [
       "latest",
       "release",
-      "release-76f1f37",
+      "release-c27c316",
       "release-5.2.1",
       "release-v5",
       "release-v5.2",

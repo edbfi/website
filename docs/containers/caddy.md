@@ -1,13 +1,19 @@
 ---
 hide:
   - toc
-title: hotio/caddy
+title: edbfi/caddy
 ---
 
-[:octicons-mark-github-16: GitHub](https://github.com/hotio/caddy){ class="header-links" target="_blank" rel="noopener" }  
-[:octicons-container-16: ghcr.io](https://github.com/orgs/hotio/packages/container/package/caddy){ class="header-links" target="_blank" rel="noopener" }  
+[:octicons-mark-github-16: GitHub](https://github.com/edbfi/caddy){ class="header-links" target="_blank" rel="noopener" }
+[:octicons-container-16: ghcr.io](https://github.com/users/edbfi/packages/container/package/caddy){ class="header-links" target="_blank" rel="noopener" }
 
-[:octicons-link-16: Upstream Project](https://caddyserver.com){ class="header-links" target="_blank" rel="noopener" }  
+[:octicons-link-16: Upstream Project](https://caddyserver.com){ class="header-links" target="_blank" rel="noopener" }
+
+<div class="image-logo"><img src="/img/image-logos/caddy.svg" alt="logo"></div>
+
+!!! question "What is this?"
+
+    A Docker image with [Caddy 2](https://caddyserver.com){: target=_blank rel="noopener" } including DNS modules for [Cloudflare](https://github.com/caddy-dns/cloudflare){: target=_blank rel="noopener" }, [Njalla](https://github.com/caddy-dns/njalla){: target=_blank rel="noopener" }, and [rate limiting](https://github.com/mholt/caddy-ratelimit){: target=_blank rel="noopener" }. The default configuration restricts access to private IP ranges only.
 
 <div id="tags-table">
   <table>
@@ -20,7 +26,7 @@ title: hotio/caddy
       </tr>
     </thead>
     <tbody id="tags-table-body">
-<tr><td><div class="tag-decoration-latest">latest</div><div id="tag27148" onclick="CopyToClipboard('tag27148');return false;" class="tag-decoration">release</div><div id="tag16519" onclick="CopyToClipboard('tag16519');return false;" class="tag-decoration">release-980d66b</div><div id="tag27403" onclick="CopyToClipboard('tag27403');return false;" class="tag-decoration">release-2.11.9</div><div id="tag4782" onclick="CopyToClipboard('tag4782');return false;" class="tag-decoration">release-v2</div><div id="tag1632" onclick="CopyToClipboard('tag1632');return false;" class="tag-decoration">release-v2.11</div><div id="tag28088" onclick="CopyToClipboard('tag28088');return false;" class="tag-decoration">release-v2.11.9</div></td><td>Releases</td><td><a href="https://github.com/hotio/caddy/commit/980d66b9847e2189283235fe0f443566c52ff991" target="_blank">Modified: meta.json</a></td><td><a href="https://github.com/hotio/caddy/actions/runs/52705043529" target="_blank">2026-12-30 07:41:12</a></td></tr>
+<tr><td><div class="tag-decoration-latest">latest</div><div id="tag25376" onclick="CopyToClipboard('tag25376');return false;" class="tag-decoration">release</div><div id="tag10394" onclick="CopyToClipboard('tag10394');return false;" class="tag-decoration">release-f1d75ab</div><div id="tag21318" onclick="CopyToClipboard('tag21318');return false;" class="tag-decoration">release-2.11.9</div><div id="tag32482" onclick="CopyToClipboard('tag32482');return false;" class="tag-decoration">release-v2</div><div id="tag32241" onclick="CopyToClipboard('tag32241');return false;" class="tag-decoration">release-v2.11</div><div id="tag5046" onclick="CopyToClipboard('tag5046');return false;" class="tag-decoration">release-v2.11.9</div></td><td>Releases</td><td><a href="https://github.com/edbfi/caddy/commit/f1d75ab5150f6e9c71ca45452afb8ba32a1d28f5" target="_blank">Modified: meta.json</a></td><td><a href="https://github.com/edbfi/caddy/actions/runs/52716699697" target="_blank">2026-12-30 08:59:41</a></td></tr>
 </tbody>
   </table>
 </div>
@@ -31,20 +37,17 @@ title: hotio/caddy
 
     ```shell linenums="1"
     docker run --rm \
-        --name="caddy" \
+        --name caddy \
         -p 80:8080 \
         -p 443:8443 \
         -e PUID=1000 \
         -e PGID=1000 \
         -e UMASK=002 \
         -e TZ="Etc/UTC" \
-        -e WEBUI_PORTS="8080/tcp,8443/tcp" \ #(3)!
         -e CUSTOM_BUILD="" \
         -v /<host_folder_config>:/config \
-        ghcr.io/hotio/caddy
+        ghcr.io/edbfi/caddy
     ```
-
-    --8<-- "includes/annotations.md"
 
 === "compose"
 
@@ -52,7 +55,7 @@ title: hotio/caddy
     services:
       caddy:
         container_name: caddy
-        image: ghcr.io/hotio/caddy
+        image: ghcr.io/edbfi/caddy
         ports:
           - "80:8080"
           - "443:8443"
@@ -61,20 +64,13 @@ title: hotio/caddy
           - PGID=1000
           - UMASK=002
           - TZ=Etc/UTC
-          - WEBUI_PORTS=8080/tcp,8443/tcp #(3)!
           - CUSTOM_BUILD
         volumes:
           - /<host_folder_config>:/config
     ```
 
-    --8<-- "includes/annotations.md"
-
-!!! info
-
-    Included modules: [caddy-dns/cloudflare](https://github.com/caddy-dns/cloudflare){ target="_blank" rel="noopener" }, [mholt/caddy-ratelimit](https://github.com/mholt/caddy-ratelimit){ target="_blank" rel="noopener" }. The default config only allows access from private ip ranges.
-
 ## Custom build
 
-If you set the environment variable `CUSTOM_BUILD` to a file location like for example `/config/caddy_linux_amd64_custom`, an attempt is made to start Caddy with that binary. The custom build can be obtained from the Caddy [download](https://caddyserver.com/download){ target="_blank" rel="noopener" } page. This is particularly useful if you need extra modules.
+If you set the environment variable `CUSTOM_BUILD` to a file location like for example `/config/caddy_linux_amd64_custom`, an attempt is made to start Caddy with that binary. The custom build can be obtained from the Caddy [download](https://caddyserver.com/download){: target=\_blank rel="noopener" } page. This is particularly useful if you need extra modules.
 
 --8<-- "includes/wireguard.md"

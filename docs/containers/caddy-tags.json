@@ -1,14 +1,14 @@
 {
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "1d6ea6ed5decce2cbd331a7c97278d760d1c3f27",
+    "commit_sha": "54b0862d35f761e1c417ceaa9df1ea8da464757f",
     "description": "Releases",
-    "last_updated": "2026-12-30T22:41:30.000Z",
-    "last_updated_url": "https://github.com/edbfi/caddy/actions/runs/52855143920",
+    "last_updated": "2027-01-01T17:56:57.000Z",
+    "last_updated_url": "https://github.com/edbfi/caddy/actions/runs/53176760361",
     "tags": [
       "latest",
       "release",
-      "release-1d6ea6e",
+      "release-54b0862",
       "release-2.11.9",
       "release-v2",
       "release-v2.11",

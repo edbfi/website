@@ -13,14 +13,14 @@
   },
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "cd336e1f592e96e7bb634e1d819f4edc6294d26d",
+    "commit_sha": "8e88b08d2a258a14f8f4146521470a6afacac1ca",
     "description": "Releases",
-    "last_updated": "2026-12-30T18:22:26.000Z",
-    "last_updated_url": "https://github.com/edbfi/obzorarr-docker/actions/runs/52812140374",
+    "last_updated": "2027-01-01T12:29:20.000Z",
+    "last_updated_url": "https://github.com/edbfi/obzorarr-docker/actions/runs/53138554773",
     "tags": [
       "latest",
       "release",
-      "release-cd336e1",
+      "release-8e88b08",
       "release-0.1.11",
       "release-v0",
       "release-v0.1",
